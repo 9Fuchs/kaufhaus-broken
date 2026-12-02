@@ -206,5 +206,25 @@
       }
     },
     "status": "PENDING_REVIEW"
+  },
+  {
+    "crawled_at": "2026-12-02T02:26:17.605624",
+    "source_type": "rss",
+    "origin": "https://www.waz.de/rss",
+    "title": "Aus für Ford-Produktion: Das Ende einer Ära",
+    "source_url": "https://www.waz.de/wirtschaft/article413830784/aus-fuer-ford-produktion-das-ende-einer-aera.html",
+    "snippet": "Die Schließung des Kölner Ford-Werkes ist ein neuer Tiefpunkt in der Krise der deutschen Automobilindustrie. Er wird nicht der letzte sein....",
+    "extracted_data": {
+      "brands_mentioned": [],
+      "years_mentioned": [],
+      "detected_title": "Manueller Vorschlag",
+      "property_signals": {
+        "owner_candidates": [],
+        "sale_offer_mentioned": false,
+        "rent_amounts_eur": [],
+        "municipal_acquisition_candidates": []
+      }
+    },
+    "status": "PENDING_REVIEW"
   }
 ]
