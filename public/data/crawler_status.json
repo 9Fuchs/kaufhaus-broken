@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-06T15:39:15+00:00",
-  "finished_at": "2026-12-06T15:39:18+00:00",
+  "started_at": "2026-12-08T18:23:21+00:00",
+  "finished_at": "2026-12-08T18:23:24+00:00",
   "trigger": "schedule",
   "success": true,
   "feeds": [
@@ -8,7 +8,7 @@
       "name": "WAZ",
       "url": "https://www.waz.de/rss",
       "success": true,
-      "matched_items": 0
+      "matched_items": 1
     },
     {
       "name": "WDR",
@@ -26,13 +26,48 @@
   "configured_feeds": 3,
   "successful_feeds": 3,
   "failed_feeds": 0,
-  "processed_items": 0,
-  "new_suggestions": 0,
-  "total_suggestions": 11,
+  "processed_items": 1,
+  "new_suggestions": 1,
+  "total_suggestions": 12,
   "error": null,
-  "last_run_at": "2026-12-06T15:39:18+00:00",
-  "duration_seconds": 3.39,
+  "last_run_at": "2026-12-08T18:23:24+00:00",
+  "duration_seconds": 2.44,
   "runs": [
+    {
+      "started_at": "2026-12-08T18:23:21+00:00",
+      "finished_at": "2026-12-08T18:23:24+00:00",
+      "trigger": "schedule",
+      "success": true,
+      "feeds": [
+        {
+          "name": "WAZ",
+          "url": "https://www.waz.de/rss",
+          "success": true,
+          "matched_items": 1
+        },
+        {
+          "name": "WDR",
+          "url": "https://www.wdr.de/nachrichten/index.rss",
+          "success": true,
+          "matched_items": 0
+        },
+        {
+          "name": "insolution.info",
+          "url": "https://www.insolution.info/rss",
+          "success": true,
+          "matched_items": 0
+        }
+      ],
+      "configured_feeds": 3,
+      "successful_feeds": 3,
+      "failed_feeds": 0,
+      "processed_items": 1,
+      "new_suggestions": 1,
+      "total_suggestions": 12,
+      "error": null,
+      "last_run_at": "2026-12-08T18:23:24+00:00",
+      "duration_seconds": 2.44
+    },
     {
       "started_at": "2026-12-06T15:39:15+00:00",
       "finished_at": "2026-12-06T15:39:18+00:00",
@@ -1047,41 +1082,6 @@
       "error": null,
       "last_run_at": "2026-11-07T12:59:26+00:00",
       "duration_seconds": 4.53
-    },
-    {
-      "started_at": "2026-11-06T14:16:03+00:00",
-      "finished_at": "2026-11-06T14:16:07+00:00",
-      "trigger": "schedule",
-      "success": true,
-      "feeds": [
-        {
-          "name": "WAZ",
-          "url": "https://www.waz.de/rss",
-          "success": true,
-          "matched_items": 0
-        },
-        {
-          "name": "WDR",
-          "url": "https://www.wdr.de/nachrichten/index.rss",
-          "success": true,
-          "matched_items": 0
-        },
-        {
-          "name": "insolution.info",
-          "url": "https://www.insolution.info/rss",
-          "success": true,
-          "matched_items": 0
-        }
-      ],
-      "configured_feeds": 3,
-      "successful_feeds": 3,
-      "failed_feeds": 0,
-      "processed_items": 0,
-      "new_suggestions": 0,
-      "total_suggestions": 1,
-      "error": null,
-      "last_run_at": "2026-11-06T14:16:07+00:00",
-      "duration_seconds": 3.7
     }
   ]
 }

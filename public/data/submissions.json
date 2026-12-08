@@ -226,5 +226,27 @@
       }
     },
     "status": "PENDING_REVIEW"
+  },
+  {
+    "crawled_at": "2026-12-08T18:23:24.205662",
+    "source_type": "rss",
+    "origin": "https://www.waz.de/rss",
+    "title": "Galeria will offenbar 37 Warenhäuser schließen - fünf Standorte in NRW bedroht",
+    "source_url": "https://www.waz.de/lokales/duisburg/article413891860/galeria-37-warenhaeuser-offenbar-vor-dem-aus-nrw-kommt-glimpflich-davon.html",
+    "snippet": "Nur 46 der 83 Galeria-Filialen sollen überleben. Das berichtet die „Textilwirtschaft“.  Verhandlungen über Mieten auch in der Region Rhein-Ruhr?...",
+    "extracted_data": {
+      "brands_mentioned": [
+        "Galeria"
+      ],
+      "years_mentioned": [],
+      "detected_title": "Mögliches Update für Galeria",
+      "property_signals": {
+        "owner_candidates": [],
+        "sale_offer_mentioned": false,
+        "rent_amounts_eur": [],
+        "municipal_acquisition_candidates": []
+      }
+    },
+    "status": "PENDING_REVIEW"
   }
 ]
