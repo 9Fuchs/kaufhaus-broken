@@ -248,5 +248,27 @@
       }
     },
     "status": "PENDING_REVIEW"
+  },
+  {
+    "crawled_at": "2026-12-09T20:56:55.014000",
+    "source_type": "rss",
+    "origin": "https://www.waz.de/rss",
+    "title": "Galeria will wohl die Hälfte der Warenhäuser schließen - rund 40 sollen bleiben",
+    "source_url": "https://www.waz.de/lokales/duisburg/article413891860/galeria-37-warenhaeuser-offenbar-vor-dem-aus-nrw-kommt-glimpflich-davon.html",
+    "snippet": "Nur rund 40 der 83 Galeria-Filialen haben laut dpa eine Überlebenschance. Insolvenzverwalter: Es gibt keine Schließungsliste. Suche nach Investoren....",
+    "extracted_data": {
+      "brands_mentioned": [
+        "Galeria"
+      ],
+      "years_mentioned": [],
+      "detected_title": "Mögliches Update für Galeria",
+      "property_signals": {
+        "owner_candidates": [],
+        "sale_offer_mentioned": false,
+        "rent_amounts_eur": [],
+        "municipal_acquisition_candidates": []
+      }
+    },
+    "status": "PENDING_REVIEW"
   }
 ]
