@@ -270,5 +270,25 @@
       }
     },
     "status": "PENDING_REVIEW"
+  },
+  {
+    "crawled_at": "2026-12-11T23:28:32.076061",
+    "source_type": "rss",
+    "origin": "https://www.waz.de/rss",
+    "title": "Wasserschaden legt Edeka monatelang lahm: So geht’s bei der Reparatur voran",
+    "source_url": "https://www.waz.de/lokales/duisburg/article413904753/wasserschaden-legt-edeka-monatelang-lahm-so-gehtE28099s-bei-der-reparatur-voran.html",
+    "snippet": "Edeka Paschmann in Duisburg ist seit zwei Monaten dicht – und bleibt es noch länger. Der Chef erklärt jetzt, welche Schritte bis zur Eröffnung folgen....",
+    "extracted_data": {
+      "brands_mentioned": [],
+      "years_mentioned": [],
+      "detected_title": "Manueller Vorschlag",
+      "property_signals": {
+        "owner_candidates": [],
+        "sale_offer_mentioned": false,
+        "rent_amounts_eur": [],
+        "municipal_acquisition_candidates": []
+      }
+    },
+    "status": "PENDING_REVIEW"
   }
 ]
