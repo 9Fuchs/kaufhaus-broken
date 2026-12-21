@@ -310,5 +310,47 @@
       }
     },
     "status": "PENDING_REVIEW"
+  },
+  {
+    "crawled_at": "2026-12-21T15:17:16.307439",
+    "source_type": "rss",
+    "origin": "https://www.waz.de/rss",
+    "title": "Flughafen in Mecklenburg-Vorpommern meldet Insolvenz an",
+    "source_url": "https://www.waz.de/wirtschaft/article414006170/flughafen-in-mecklenburg-vorpommern-meldet-insolvenz-an.html",
+    "snippet": "Der Flughafen Rostock-Laage in Mecklenburg-Vorpommern steckt in finanziellen Schwierigkeiten. Nun wurde ein Insolvenzverfahren beantragt....",
+    "extracted_data": {
+      "brands_mentioned": [],
+      "years_mentioned": [],
+      "detected_title": "Manueller Vorschlag",
+      "property_signals": {
+        "owner_candidates": [],
+        "sale_offer_mentioned": false,
+        "rent_amounts_eur": [],
+        "municipal_acquisition_candidates": []
+      }
+    },
+    "status": "PENDING_REVIEW"
+  },
+  {
+    "crawled_at": "2026-12-21T15:17:16.309626",
+    "source_type": "rss",
+    "origin": "https://www.waz.de/rss",
+    "title": "„Die gute Fee im Haus“ – über 45 Jahre bei Karstadt und jetzt jeden Tag im Ehrenamt",
+    "source_url": "https://www.waz.de/lokales/essen/article413977531/die-gute-fee-im-haus-ueber-45-jahre-bei-karstadt-und-jetzt-jeden-tag-im-ehrenamt.html",
+    "snippet": "Fahrdienste, Kuchenbuffet, Kochgruppe: Mit fast 70 hilft die Essenerin Anne Stöckmann, wo sie kann. Warum das für sie auch eine Art späte Selbstverwirklichung ist....",
+    "extracted_data": {
+      "brands_mentioned": [
+        "Karstadt"
+      ],
+      "years_mentioned": [],
+      "detected_title": "Mögliches Update für Karstadt",
+      "property_signals": {
+        "owner_candidates": [],
+        "sale_offer_mentioned": false,
+        "rent_amounts_eur": [],
+        "municipal_acquisition_candidates": []
+      }
+    },
+    "status": "PENDING_REVIEW"
   }
 ]
