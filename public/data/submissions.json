@@ -352,5 +352,51 @@
       }
     },
     "status": "PENDING_REVIEW"
+  },
+  {
+    "crawled_at": "2026-12-28T16:37:02.419620",
+    "source_type": "rss",
+    "origin": "https://www.waz.de/rss",
+    "title": "Sauna ohne fremde Blicke: Essener Wellnesskette Wellnest hat neue Pläne",
+    "source_url": "https://www.waz.de/lokales/essen/article413990745/sauna-ohne-fremde-blicke-essener-wellnesskette-wellnest-hat-neue-plaene.html",
+    "snippet": "Entspannen in privaten „Nestern“: Wellnest will bundesweit wachsen und hat die Generation Z im Blick. Interesse an ehemaligen Galeria-Standorten....",
+    "extracted_data": {
+      "brands_mentioned": [
+        "Galeria"
+      ],
+      "years_mentioned": [],
+      "detected_title": "Mögliches Update für Galeria",
+      "property_signals": {
+        "owner_candidates": [],
+        "sale_offer_mentioned": false,
+        "rent_amounts_eur": [],
+        "municipal_acquisition_candidates": []
+      }
+    },
+    "status": "PENDING_REVIEW"
+  },
+  {
+    "crawled_at": "2026-12-28T16:37:02.420288",
+    "source_type": "rss",
+    "origin": "https://www.waz.de/rss",
+    "title": "Ruhrpark Bochum: Die neue Chefin über Karstadt, Kaufland und neue Geschäfte",
+    "source_url": "https://www.waz.de/lokales/bochum/article413959568/ruhrpark-bochum-die-neue-chefin-ueber-karstadt-kaufland-und-neue-geschaefte.html",
+    "snippet": "Seit März 2026 leitet Janina Cho den Ruhrpark Bochum. Im Interview verrät sie spannende Zahlen und Ziele für das Einkaufszentrum an der A40....",
+    "extracted_data": {
+      "brands_mentioned": [
+        "Karstadt"
+      ],
+      "years_mentioned": [
+        "2026"
+      ],
+      "detected_title": "Mögliches Update für Karstadt",
+      "property_signals": {
+        "owner_candidates": [],
+        "sale_offer_mentioned": false,
+        "rent_amounts_eur": [],
+        "municipal_acquisition_candidates": []
+      }
+    },
+    "status": "PENDING_REVIEW"
   }
 ]
