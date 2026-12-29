@@ -398,5 +398,49 @@
       }
     },
     "status": "PENDING_REVIEW"
+  },
+  {
+    "crawled_at": "2026-12-29T14:59:22.302235",
+    "source_type": "rss",
+    "origin": "https://www.waz.de/rss",
+    "title": "Galeria reißt Fiege-Lager Unna in den Abgrund - 1250 Beschäftigte bald ohne Job",
+    "source_url": "https://www.waz.de/lokales/essen/article414052447/galeria-reisst-fiege-lager-unna-in-den-abgrund-1250-beschaeftigte-bald-ohne-job.html",
+    "snippet": "Ein alter Bekannter will Galeria retten. Nicht nur Warenhäuser sollen schließen. Schon im April ist Schluss für das Logistikzentrum in Unna....",
+    "extracted_data": {
+      "brands_mentioned": [
+        "Galeria"
+      ],
+      "years_mentioned": [],
+      "detected_title": "Mögliches Update für Galeria",
+      "property_signals": {
+        "owner_candidates": [],
+        "sale_offer_mentioned": false,
+        "rent_amounts_eur": [],
+        "municipal_acquisition_candidates": []
+      }
+    },
+    "status": "PENDING_REVIEW"
+  },
+  {
+    "crawled_at": "2026-12-29T14:59:22.303264",
+    "source_type": "rss",
+    "origin": "https://www.waz.de/rss",
+    "title": "Galeria braucht einen echten Neuanfang – oder aber einen Schlussstrich",
+    "source_url": "https://www.waz.de/wirtschaft/article414052696/galeria-braucht-einen-echten-neuanfang-oder-aber-einen-schlussstrich.html",
+    "snippet": "Der Fußball-Mäzen Bernd Beetz ist bei Galeria gescheitert, greift aber erneut nach der Kaufhauskette. Doch die Ikone muss raus aus der Insolvenzkaskade....",
+    "extracted_data": {
+      "brands_mentioned": [
+        "Galeria"
+      ],
+      "years_mentioned": [],
+      "detected_title": "Mögliches Update für Galeria",
+      "property_signals": {
+        "owner_candidates": [],
+        "sale_offer_mentioned": false,
+        "rent_amounts_eur": [],
+        "municipal_acquisition_candidates": []
+      }
+    },
+    "status": "PENDING_REVIEW"
   }
 ]
